@@ -1,10 +1,9 @@
 Generative AI Systems Design
 
 Articles: 
-https://arxiv.org/html/2401.14484v1#S6 [Design Principles for Generative AI Applications]
+[Design Principles for Generative AI Applications] https://arxiv.org/html/2401.14484v1#S6 
 
-https://www.linkedin.com/pulse/from-concept-creation-six-essential-design-principles-harsha-srivatsa-c16xc [From Concept to Creation: Six Essential Design Principles for Generative AI Systems Design]
-
+[From Concept to Creation: Six Essential Design Principles for Generative AI Systems Design] https://www.linkedin.com/pulse/from-concept-creation-six-essential-design-principles-harsha-srivatsa-c16xc 
 
 Generative AI Design Patterns
 
