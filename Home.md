@@ -1,4 +1,4 @@
-Generative AI Systems Design
+**Generative AI Systems Design**
 
 Articles: 
 [Design Principles for Generative AI Applications] https://arxiv.org/html/2401.14484v1#S6 
