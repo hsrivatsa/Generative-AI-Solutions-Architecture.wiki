@@ -6,7 +6,7 @@ Articles:
 
 [From Concept to Creation: Six Essential Design Principles for Generative AI Systems Design] https://www.linkedin.com/pulse/from-concept-creation-six-essential-design-principles-harsha-srivatsa-c16xc 
 
-Generative AI Design Patterns
+# # # Generative AI Design Patterns
 
 Generative AI Solutions Architecture
 
